@@ -10,22 +10,22 @@ export function WelcomeStep() {
   const features = [
     {
       icon: Lock,
-      title: 'Your data never leaves your device',
+      title: 'Локальная обработка данных',
     },
     {
       icon: Sparkles,
-      title: 'Intelligent summaries & insights',
+      title: 'ИИ-итоги и анализ совещаний',
     },
     {
       icon: Cpu,
-      title: 'Works offline, no cloud required',
+      title: 'Работа без интернета и облака',
     },
   ];
 
   return (
     <OnboardingContainer
-      title="Welcome to Meetily"
-      description="Record. Transcribe. Summarize. All on your device."
+      title="Добро пожаловать в Meetily"
+      description="Запись, расшифровка и итоги — на вашем устройстве."
       step={1}
       hideProgress={true}
     >
@@ -56,9 +56,9 @@ export function WelcomeStep() {
             onClick={goNext}
             className="w-full h-11 bg-gray-900 hover:bg-gray-800 text-white"
           >
-            Get Started
+            Начать
           </Button>
-          <p className="text-xs text-center text-gray-500">Takes less than 3 minutes</p>
+          <p className="text-xs text-center text-gray-500">Настройка займёт несколько минут</p>
         </div>
       </div>
     </OnboardingContainer>
